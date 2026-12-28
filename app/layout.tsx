@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" data-demo-revision="atelier-20261228-c1">
+    <html lang="fr" data-demo-revision="atelier-20261228-c2">
       <body>{children}</body>
     </html>
   )
